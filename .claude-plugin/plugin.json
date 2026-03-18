@@ -1,0 +1,8 @@
+{
+  "name": "daily-log-by-git",
+  "description": "根据 git 提交记录自动生成指定日期的工作日报（Markdown 格式），支持指定仓库路径或扫描全部默认仓库",
+  "author": {
+    "name": "LaiYongBin",
+    "email": ""
+  }
+}
